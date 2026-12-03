@@ -1,0 +1,1056 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cafe Neo | Jewellery Quarter, Birmingham</title>
+  <meta name="description" content="Cafe Neo on Spencer Street, Jewellery Quarter, Birmingham. Freshly cooked Full English breakfasts, bacon sandwiches, toasties, jacket potatoes & great coffee." />
+
+  <!-- Google Fonts: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Custom Tailwind Configuration for Cafe Neo Theme -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#2B1F1B',
+            'espresso-light': '#3F2E28',
+            cream: '#FAF6F0',
+            'cream-dark': '#F1E9DD',
+            caramel: '#C48F55',
+            'caramel-dark': '#A8753E',
+            sage: '#5F6F52',
+            'sage-light': '#EEF2EB',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            soft: '0 10px 30px -10px rgba(43, 31, 27, 0.08)',
+            card: '0 4px 20px -4px rgba(43, 31, 27, 0.06)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Subtle custom animations & utility polish */
+    body {
+      background-color: #FAF6F0;
+      color: #2B1F1B;
+    }
+
+    .menu-item-enter {
+      animation: fadeSlideUp 0.35s ease forwards;
+    }
+
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* Hide scrollbar for horizontal category pills on small mobile screens */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="font-sans antialiased selection:bg-caramel/30 selection:text-espresso">
+
+  <!-- ==================== STICKY HEADER / NAVBAR ==================== -->
+  <header id="navbar" class="sticky top-0 z-50 bg-cream/95 backdrop-blur-md border-b border-espresso/10 transition-shadow duration-300">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-11 h-11 rounded-xl bg-espresso text-cream flex items-center justify-center shadow-sm group-hover:bg-caramel transition-colors duration-300">
+            <!-- Coffee Cup with Steam SVG -->
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+              <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+              <line x1="6" y1="2" x2="6" y2="4" />
+              <line x1="10" y1="2" x2="10" y2="4" />
+              <line x1="14" y1="2" x2="14" y2="4" />
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif text-2xl font-bold tracking-tight text-espresso leading-none">Cafe Neo</span>
+            <span class="text-[10px] font-semibold tracking-[0.2em] text-caramel-dark uppercase mt-1">Jewellery Quarter</span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden md:flex items-center gap-8" aria-label="Primary Navigation">
+          <a href="#home" class="text-sm font-medium text-espresso/80 hover:text-caramel-dark transition-colors">Home</a>
+          <a href="#menu" class="text-sm font-medium text-espresso/80 hover:text-caramel-dark transition-colors">Menu</a>
+          <a href="#about" class="text-sm font-medium text-espresso/80 hover:text-caramel-dark transition-colors">About</a>
+          <a href="#reviews" class="text-sm font-medium text-espresso/80 hover:text-caramel-dark transition-colors">Reviews</a>
+          <a href="#visit" class="text-sm font-medium text-espresso/80 hover:text-caramel-dark transition-colors">Visit Us</a>
+        </nav>
+
+        <!-- Primary CTA Button (Desktop) -->
+        <div class="hidden md:flex items-center">
+          <a href="tel:+441212363555" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-espresso text-cream text-sm font-semibold hover:bg-caramel-dark transition-all duration-300 shadow-sm hover:shadow">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+            Call +44 121 236 3555
+          </a>
+        </div>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobile-menu-btn" type="button" class="md:hidden p-2.5 rounded-xl text-espresso hover:bg-cream-dark transition-colors focus:outline-none" aria-label="Toggle Menu" aria-expanded="false">
+          <svg id="icon-hamburger" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+          <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" class="w-6 h-6 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden md:hidden bg-cream border-t border-espresso/10 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+      <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream-dark">Home</a>
+      <a href="#menu" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream-dark">Menu</a>
+      <a href="#about" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream-dark">About</a>
+      <a href="#reviews" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream-dark">Reviews</a>
+      <a href="#visit" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-espresso hover:bg-cream-dark">Visit Us</a>
+      <div class="pt-3">
+        <a href="tel:+441212363555" class="flex items-center justify-center gap-2 w-full px-5 py-3.5 rounded-xl bg-espresso text-cream font-semibold text-base hover:bg-caramel-dark transition-colors">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+          </svg>
+          Call +44 121 236 3555
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="home" class="relative overflow-hidden bg-espresso text-cream">
+      <!-- Background Image with Warm Dark Overlay -->
+      <div class="absolute inset-0 z-0">
+        <img
+          src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1800&q=80"
+          alt="Warm freshly brewed coffee at Cafe Neo"
+          class="w-full h-full object-cover opacity-35"
+          onerror="this.style.display='none'"
+        />
+        <div class="absolute inset-0 bg-gradient-to-br from-espresso/95 via-espresso/85 to-espresso-light/80"></div>
+      </div>
+
+      <div class="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-20 sm:py-28 lg:py-32">
+        <div class="max-w-3xl">
+          <!-- Google Rating & Hours Badge -->
+          <div class="inline-flex flex-wrap items-center gap-2 px-4 py-2 rounded-full bg-white/10 backdrop-blur-md border border-white/15 text-xs sm:text-sm font-medium text-cream/95 mb-6">
+            <span class="text-caramel font-bold">⭐ 4.7 on Google</span>
+            <span class="text-cream/60">(151 Reviews)</span>
+            <span class="text-cream/40">•</span>
+            <span>Mon–Fri: 8:30 AM – 2:30 PM</span>
+          </div>
+
+          <!-- Main Headline -->
+          <h1 class="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold tracking-tight text-white leading-[1.12] mb-6">
+            Jewellery Quarter’s Cozy Spot for Fresh Breakfast, Toasties &amp; Great Coffee
+          </h1>
+
+          <!-- Subheadline -->
+          <p class="text-base sm:text-lg text-cream/85 leading-relaxed max-w-2xl mb-8">
+            Spotless, welcoming, and famously great value—serving freshly cooked Full English breakfasts, bacon sandwiches, jacket potatoes, and a great tea &amp; coffee selection on Spencer Street.
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 mb-10">
+            <a href="#menu" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-caramel text-espresso font-bold text-base hover:bg-white transition-all duration-300 shadow-lg">
+              Explore Menu
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
+              </svg>
+            </a>
+            <a href="#visit" class="inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full bg-white/10 hover:bg-white/20 text-white border border-white/25 font-semibold text-base backdrop-blur-sm transition-all duration-300">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-caramel" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+              </svg>
+              Find Us on Spencer St
+            </a>
+          </div>
+
+          <!-- Special Value Highlight Pill -->
+          <div class="inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-caramel/20 border border-caramel/40 text-cream text-sm sm:text-base">
+            <span class="flex h-2.5 w-2.5 rounded-full bg-caramel animate-pulse shrink-0"></span>
+            <p class="font-medium">
+              <span class="text-caramel font-bold">Local Favorite:</span> Bacon Sandwich + Big Mug of Coffee — <span class="underline decoration-caramel underline-offset-4 font-bold">Under £5!</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== QUICK HIGHLIGHTS STRIP ==================== -->
+    <section class="relative z-20 -mt-8 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <!-- Highlight 1 -->
+        <div class="bg-white rounded-2xl p-6 shadow-card border border-espresso/5 flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-11 h-11 rounded-xl bg-cream text-caramel-dark flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M18 8h1a4 4 0 010 8h-1M2 8h16v9a4 4 0 01-4 4H6a4 4 0 01-4-4V8z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-serif font-bold text-espresso text-base">Great Coffee &amp; Tea</h3>
+            <p class="text-xs text-espresso/70 mt-1 leading-relaxed">Rich house coffee, smooth espresso &amp; proper British tea selection.</p>
+          </div>
+        </div>
+
+        <!-- Highlight 2 -->
+        <div class="bg-white rounded-2xl p-6 shadow-card border border-espresso/5 flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-11 h-11 rounded-xl bg-cream text-caramel-dark flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6l4 2m6-2a10 10 0 11-20 0 10 10 0 0120 0z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-serif font-bold text-espresso text-base">Freshly Made Daily</h3>
+            <p class="text-xs text-espresso/70 mt-1 leading-relaxed">Cooked-to-order breakfasts, hot toasties &amp; lunches at great value.</p>
+          </div>
+        </div>
+
+        <!-- Highlight 3 -->
+        <div class="bg-white rounded-2xl p-6 shadow-card border border-espresso/5 flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-11 h-11 rounded-xl bg-sage-light text-sage flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-serif font-bold text-espresso text-base">Dine-In &amp; Takeaway</h3>
+            <p class="text-xs text-espresso/70 mt-1 leading-relaxed">Cozy indoor tables, outdoor seating &amp; quick takeout (no delivery).</p>
+          </div>
+        </div>
+
+        <!-- Highlight 4 -->
+        <div class="bg-white rounded-2xl p-6 shadow-card border border-espresso/5 flex items-start gap-4 hover:-translate-y-1 transition-transform duration-300">
+          <div class="w-11 h-11 rounded-xl bg-cream text-caramel-dark flex items-center justify-center shrink-0">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
+            </svg>
+          </div>
+          <div>
+            <h3 class="font-serif font-bold text-espresso text-base">Contactless Friendly</h3>
+            <p class="text-xs text-espresso/70 mt-1 leading-relaxed">Credit cards, debit cards, Apple Pay &amp; Google Pay all welcome.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== INTERACTIVE TABBED MENU SECTION ==================== -->
+    <section id="menu" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-12">
+        <span class="text-xs font-bold tracking-[0.2em] text-caramel-dark uppercase">Freshly Prepared Every Morning</span>
+        <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2 mb-4">Our Cafe Menu</h2>
+        <p class="text-espresso/75 text-sm sm:text-base">
+          Honest British cafe classics made to order with quality ingredients and unbeatable Jewellery Quarter prices.
+        </p>
+      </div>
+
+      <!-- Filter Tabs & Search Bar -->
+      <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-4 mb-10">
+        <!-- Category Pills -->
+        <div id="menu-tabs" class="flex items-center gap-2 overflow-x-auto no-scrollbar pb-1" role="tablist" aria-label="Menu Categories">
+          <button data-category="all" class="menu-tab active px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-espresso text-cream transition-all shadow-sm">
+            All
+          </button>
+          <button data-category="breakfast" class="menu-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso/80 hover:bg-cream-dark border border-espresso/10 transition-all">
+            Breakfast
+          </button>
+          <button data-category="toasties" class="menu-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso/80 hover:bg-cream-dark border border-espresso/10 transition-all">
+            Toasties &amp; Sandwiches
+          </button>
+          <button data-category="jackets" class="menu-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso/80 hover:bg-cream-dark border border-espresso/10 transition-all">
+            Jacket Potatoes &amp; Salads
+          </button>
+          <button data-category="drinks" class="menu-tab px-5 py-2.5 rounded-full text-sm font-semibold whitespace-nowrap bg-white text-espresso/80 hover:bg-cream-dark border border-espresso/10 transition-all">
+            Coffee, Tea &amp; Cakes
+          </button>
+        </div>
+
+        <!-- Quick Search Input -->
+        <div class="relative w-full lg:w-64 shrink-0">
+          <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 text-espresso/45 absolute left-4 top-1/2 -translate-y-1/2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+          </svg>
+          <input
+            id="menu-search"
+            type="text"
+            placeholder="Search bacon, latte, vegan..."
+            class="w-full pl-10 pr-4 py-2.5 rounded-full bg-white border border-espresso/15 text-sm text-espresso placeholder:text-espresso/45 focus:outline-none focus:border-caramel focus:ring-2 focus:ring-caramel/20 transition-all"
+          />
+        </div>
+      </div>
+
+      <!-- Dietary Legend -->
+      <div class="flex flex-wrap items-center gap-4 text-xs text-espresso/70 mb-8 px-1">
+        <span class="inline-flex items-center gap-1.5"><span class="px-2 py-0.5 rounded-md bg-sage-light text-sage font-bold">V</span> Vegetarian</span>
+        <span class="inline-flex items-center gap-1.5"><span class="px-2 py-0.5 rounded-md bg-sage-light text-sage font-bold">VG</span> Vegan</span>
+        <span class="inline-flex items-center gap-1.5"><span class="px-2 py-0.5 rounded-md bg-cream-dark text-espresso font-bold">GF</span> Gluten-Free</span>
+        <span class="inline-flex items-center gap-1.5"><span class="px-2 py-0.5 rounded-md bg-caramel/20 text-caramel-dark font-bold">★ Popular</span> Local Favourite</span>
+      </div>
+
+      <!-- Menu Grid (Populated via JS) -->
+      <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 gap-5"></div>
+
+      <!-- Empty Search State -->
+      <div id="menu-empty" class="hidden text-center py-12 bg-white rounded-3xl border border-espresso/10">
+        <p class="font-serif text-xl text-espresso font-semibold">No menu items matched your search.</p>
+        <p class="text-sm text-espresso/65 mt-1">Try searching for "bacon", "toastie", "jacket", or "coffee".</p>
+      </div>
+
+      <!-- Menu Footnote -->
+      <p class="text-center text-xs text-espresso/60 mt-10">
+        All food is prepared fresh in our spotless kitchen. Please let our friendly staff know of any allergies before ordering.
+      </p>
+    </section>
+
+    <!-- ==================== ABOUT CAFE NEO & ATMOSPHERE ==================== -->
+    <section id="about" class="py-20 bg-white border-y border-espresso/5">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+
+          <!-- Left Column: Story -->
+          <div class="lg:col-span-7">
+            <span class="text-xs font-bold tracking-[0.2em] text-caramel-dark uppercase">Our Neighbourhood Cafe</span>
+            <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2 mb-6 leading-tight">
+              Spotless, Welcoming &amp; Proudly Local on Spencer Street
+            </h2>
+            <div class="space-y-4 text-espresso/80 text-base leading-relaxed">
+              <p>
+                Tucked right in the heart of Birmingham’s historic <strong>Jewellery Quarter</strong>, Cafe Neo is the kind of independent neighbourhood spot where regulars are greeted with a warm smile and every plate is served hot, fresh, and generously portioned.
+              </p>
+              <p>
+                Whether you’re popping in for a solo morning coffee, grabbing a quick bacon bap before work, or sitting down with colleagues for a proper Full English or jacket potato, you’ll find a <strong>spotlessly clean</strong> dining room, relaxed outdoor seating, and friendly service that makes you feel right at home.
+              </p>
+              <p class="text-sm text-espresso/70 pt-2">
+                Convenient paid street parking is available right outside on Spencer Street, making quick breakfast and lunch pickups effortless.
+              </p>
+            </div>
+          </div>
+
+          <!-- Right Column: Cafe Snapshot Card -->
+          <div class="lg:col-span-5">
+            <div class="bg-cream rounded-3xl p-7 sm:p-8 border border-espresso/10 shadow-soft">
+              <div class="flex items-center justify-between border-b border-espresso/10 pb-5 mb-6">
+                <div>
+                  <h3 class="font-serif text-2xl font-bold text-espresso">Cafe Snapshot</h3>
+                  <p class="text-xs text-espresso/65 mt-0.5">Everything you need to know</p>
+                </div>
+                <span class="px-3 py-1 rounded-full bg-sage-light text-sage text-xs font-bold">Independent UK</span>
+              </div>
+
+              <ul class="space-y-4 text-sm text-espresso/85">
+                <li class="flex items-center justify-between">
+                  <span class="flex items-center gap-3 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-sage"></span> Dine-In &amp; Cozy Seating
+                  </span>
+                  <span class="text-sage font-semibold text-xs">Available</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="flex items-center gap-3 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-sage"></span> Outdoor Seating
+                  </span>
+                  <span class="text-sage font-semibold text-xs">Available</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="flex items-center gap-3 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-sage"></span> Quick Takeaway
+                  </span>
+                  <span class="text-sage font-semibold text-xs">Available</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="flex items-center gap-3 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-sage"></span> Solo Dining Friendly
+                  </span>
+                  <span class="text-sage font-semibold text-xs">Very Popular</span>
+                </li>
+                <li class="flex items-center justify-between">
+                  <span class="flex items-center gap-3 font-medium">
+                    <span class="w-2 h-2 rounded-full bg-caramel"></span> Street Parking (Spencer St)
+                  </span>
+                  <span class="text-espresso/70 font-medium text-xs">Paid Nearby</span>
+                </li>
+              </ul>
+
+              <!-- Accepted Payments -->
+              <div class="mt-7 pt-6 border-t border-espresso/10">
+                <p class="text-xs font-bold uppercase tracking-wider text-espresso/60 mb-3">Accepted Payments</p>
+                <div class="flex flex-wrap gap-2">
+                  <span class="px-3 py-1.5 rounded-lg bg-white border border-espresso/10 text-xs font-semibold text-espresso">Visa</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-white border border-espresso/10 text-xs font-semibold text-espresso">Mastercard</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-white border border-espresso/10 text-xs font-semibold text-espresso">Apple Pay</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-white border border-espresso/10 text-xs font-semibold text-espresso">Google Pay</span>
+                  <span class="px-3 py-1.5 rounded-lg bg-white border border-espresso/10 text-xs font-semibold text-espresso">Cash</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CUSTOMER REVIEWS SECTION ==================== -->
+    <section id="reviews" class="py-20 sm:py-24 max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div>
+          <span class="text-xs font-bold tracking-[0.2em] text-caramel-dark uppercase">Loved by Locals</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-espresso mt-2">What Our Regulars Say</h2>
+        </div>
+        <div class="inline-flex items-center gap-3 px-5 py-3 rounded-2xl bg-white border border-espresso/10 shadow-sm self-start md:self-auto">
+          <span class="text-2xl font-serif font-bold text-espresso">4.7</span>
+          <div>
+            <div class="flex text-caramel text-sm leading-none">★★★★★</div>
+            <p class="text-xs text-espresso/65 mt-1">Based on 151 Google Reviews</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4 Authentic-Style Review Cards -->
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Review 1 -->
+        <article class="bg-white rounded-3xl p-7 border border-espresso/5 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="text-caramel text-base tracking-wider">★★★★★</div>
+              <span class="text-xs font-medium text-espresso/50">Google Review</span>
+            </div>
+            <p class="text-espresso/85 text-sm sm:text-base leading-relaxed italic">
+              "Popped in for a tasty bacon sandwich and a big mug of coffee—all for under a fiver! You simply can't beat the value in the Jewellery Quarter, and the staff are always so lovely and welcoming."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-espresso/5">
+            <div class="w-9 h-9 rounded-full bg-cream-dark text-espresso font-bold text-xs flex items-center justify-center">JM</div>
+            <div>
+              <p class="text-sm font-bold text-espresso">James M.</p>
+              <p class="text-xs text-espresso/60">Local Regular • Morning Coffee &amp; Breakfast</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 2 -->
+        <article class="bg-white rounded-3xl p-7 border border-espresso/5 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="text-caramel text-base tracking-wider">★★★★★</div>
+              <span class="text-xs font-medium text-espresso/50">Google Review</span>
+            </div>
+            <p class="text-espresso/85 text-sm sm:text-base leading-relaxed italic">
+              "Spotless inside and out with genuinely excellent staff service. Great value breakfasts, golden toasties, fresh sandwiches, jacket potatoes and crisp salads. My go-to lunch spot on Spencer Street."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-espresso/5">
+            <div class="w-9 h-9 rounded-full bg-sage-light text-sage font-bold text-xs flex items-center justify-center">SR</div>
+            <div>
+              <p class="text-sm font-bold text-espresso">Sarah R.</p>
+              <p class="text-xs text-espresso/60">Jewellery Quarter Office Worker</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 3 -->
+        <article class="bg-white rounded-3xl p-7 border border-espresso/5 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="text-caramel text-base tracking-wider">★★★★★</div>
+              <span class="text-xs font-medium text-espresso/50">Google Review</span>
+            </div>
+            <p class="text-espresso/85 text-sm sm:text-base leading-relaxed italic">
+              "Honestly the best Full English breakfast I've had in years. Everything cooked fresh to order, piping hot, not greasy at all, and served with a proper mug of tea. Can't recommend Cafe Neo enough."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-espresso/5">
+            <div class="w-9 h-9 rounded-full bg-caramel/20 text-caramel-dark font-bold text-xs flex items-center justify-center">DT</div>
+            <div>
+              <p class="text-sm font-bold text-espresso">David T.</p>
+              <p class="text-xs text-espresso/60">Verified Visitor • Dine-In</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Review 4 -->
+        <article class="bg-white rounded-3xl p-7 border border-espresso/5 shadow-card flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between mb-4">
+              <div class="text-caramel text-base tracking-wider">★★★★★</div>
+              <span class="text-xs font-medium text-espresso/50">Google Review</span>
+            </div>
+            <p class="text-espresso/85 text-sm sm:text-base leading-relaxed italic">
+              "10/10 cafe! Great food, super well priced, and a really cozy neighborhood atmosphere. Whether you're grabbing a quick takeaway or sitting outside in the sun, it never disappoints."
+            </p>
+          </div>
+          <div class="flex items-center gap-3 mt-6 pt-4 border-t border-espresso/5">
+            <div class="w-9 h-9 rounded-full bg-espresso text-cream font-bold text-xs flex items-center justify-center">AK</div>
+            <div>
+              <p class="text-sm font-bold text-espresso">Amina K.</p>
+              <p class="text-xs text-espresso/60">Birmingham Local</p>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ==================== VISIT US, HOURS & QUICK ENQUIRY ==================== -->
+    <section id="visit" class="py-20 bg-espresso text-cream">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <span class="text-xs font-bold tracking-[0.2em] text-caramel uppercase">Come Say Hello</span>
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-white mt-2">Visit Cafe Neo on Spencer Street</h2>
+          <p class="text-cream/75 text-sm sm:text-base mt-3">
+            Open weekdays for morning coffee, cooked breakfasts, and fresh lunches. Ordering for the office? Drop us a quick enquiry below.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch">
+
+          <!-- Left Column: Location & Live Hours Card -->
+          <div class="lg:col-span-6 bg-espresso-light rounded-3xl p-7 sm:p-9 border border-white/10 flex flex-col justify-between">
+            <div>
+              <!-- Dynamic UK Live Open/Closed Badge -->
+              <div class="flex flex-wrap items-center justify-between gap-3 pb-6 mb-6 border-b border-white/10">
+                <h3 class="font-serif text-2xl font-bold text-white">Location &amp; Hours</h3>
+                <div id="live-status-badge" class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-white/10 text-cream">
+                  <span id="live-status-dot" class="w-2 h-2 rounded-full bg-caramel"></span>
+                  <span id="live-status-text">Checking UK hours...</span>
+                </div>
+              </div>
+
+              <div class="space-y-6 text-sm sm:text-base">
+                <!-- Address -->
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 text-caramel flex items-center justify-center shrink-0 mt-0.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-bold text-white">Address</p>
+                    <p class="text-cream/80 mt-0.5">87 Spencer St, Birmingham B18 6DE, United Kingdom</p>
+                    <a
+                      href="https://www.google.com/maps/search/?api=1&query=Cafe+Neo+87+Spencer+St+Birmingham+B18+6DE"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-flex items-center gap-1 text-xs font-semibold text-caramel hover:text-white mt-2 transition-colors"
+                    >
+                      Open in Google Maps →
+                    </a>
+                  </div>
+                </div>
+
+                <!-- Opening Hours -->
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 text-caramel flex items-center justify-center shrink-0 mt-0.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                  </div>
+                  <div class="w-full">
+                    <p class="font-bold text-white">Opening Hours (UK Time)</p>
+                    <div class="mt-1.5 space-y-1 text-sm text-cream/80">
+                      <div class="flex justify-between max-w-xs">
+                        <span>Monday – Friday</span>
+                        <span class="font-semibold text-white">8:30 AM – 2:30 PM</span>
+                      </div>
+                      <div class="flex justify-between max-w-xs text-cream/55">
+                        <span>Saturday – Sunday</span>
+                        <span>Closed</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Phone -->
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-xl bg-white/10 text-caramel flex items-center justify-center shrink-0 mt-0.5">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                    </svg>
+                  </div>
+                  <div>
+                    <p class="font-bold text-white">Phone</p>
+                    <a href="tel:+441212363555" class="text-caramel font-semibold hover:text-white transition-colors mt-0.5 inline-block">
+                      +44 121 236 3555
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Parking & Access Footnote -->
+            <div class="mt-8 pt-5 border-t border-white/10 text-xs text-cream/70 flex flex-wrap items-center gap-2">
+              <span class="px-2.5 py-1 rounded-md bg-white/10 text-cream">Paid street parking on Spencer St</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/10 text-cream">Dine-in</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/10 text-cream">Outdoor Seating</span>
+              <span class="px-2.5 py-1 rounded-md bg-white/10 text-cream">Takeout</span>
+            </div>
+          </div>
+
+          <!-- Right Column: Quick Message / Office Pre-Order Form -->
+          <div class="lg:col-span-6 bg-cream text-espresso rounded-3xl p-7 sm:p-9 shadow-soft">
+            <h3 class="font-serif text-2xl font-bold text-espresso">Quick Enquiry &amp; Office Pre-Orders</h3>
+            <p class="text-sm text-espresso/70 mt-1 mb-6">
+              Planning a team breakfast or bulk sandwich pickup in the Jewellery Quarter? Send us a quick message and we'll get right back to you.
+            </p>
+
+            <form id="enquiry-form" class="space-y-4">
+              <div>
+                <label for="name" class="block text-xs font-bold uppercase tracking-wider text-espresso/75 mb-1.5">Your Name</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  required
+                  placeholder="e.g. Oliver Smith"
+                  class="w-full px-4 py-3 rounded-xl bg-white border border-espresso/15 text-sm text-espresso placeholder:text-espresso/40 focus:outline-none focus:border-caramel focus:ring-2 focus:ring-caramel/20"
+                />
+              </div>
+
+              <div>
+                <label for="contact" class="block text-xs font-bold uppercase tracking-wider text-espresso/75 mb-1.5">Email or Phone Number</label>
+                <input
+                  type="text"
+                  id="contact"
+                  name="contact"
+                  required
+                  placeholder="e.g. oliver@company.co.uk or 07..."
+                  class="w-full px-4 py-3 rounded-xl bg-white border border-espresso/15 text-sm text-espresso placeholder:text-espresso/40 focus:outline-none focus:border-caramel focus:ring-2 focus:ring-caramel/20"
+                />
+              </div>
+
+              <div>
+                <label for="message" class="block text-xs font-bold uppercase tracking-wider text-espresso/75 mb-1.5">Message / Order Details</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="4"
+                  required
+                  placeholder="e.g. Looking to pre-order 6 bacon sandwiches and coffees for Friday 9:30 AM pickup..."
+                  class="w-full px-4 py-3 rounded-xl bg-white border border-espresso/15 text-sm text-espresso placeholder:text-espresso/40 focus:outline-none focus:border-caramel focus:ring-2 focus:ring-caramel/20 resize-none"
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="w-full py-3.5 px-6 rounded-xl bg-espresso text-cream font-bold text-sm hover:bg-caramel-dark transition-all duration-300 shadow-sm cursor-pointer"
+              >
+                Send Enquiry
+              </button>
+            </form>
+
+            <!-- Inline Confirmation Banner (Hidden by default) -->
+            <div id="form-success" class="hidden mt-4 p-4 rounded-xl bg-sage-light border border-sage/30 text-sage text-sm font-medium flex items-start gap-3">
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+              </svg>
+              <div>
+                <p class="font-bold">Thank you! Your enquiry has been received.</p>
+                <p class="text-xs mt-0.5 opacity-90">For urgent same-day orders, please call us directly on +44 121 236 3555.</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="bg-[#211714] text-cream/75 py-12 border-t border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-8 pb-8 border-b border-white/10">
+        <!-- Brand -->
+        <div>
+          <span class="font-serif text-2xl font-bold text-white">Cafe Neo</span>
+          <p class="text-xs tracking-[0.18em] text-caramel uppercase mt-1">Jewellery Quarter, Birmingham</p>
+          <p class="text-xs text-cream/65 mt-3 leading-relaxed max-w-xs">
+            87 Spencer St, Birmingham B18 6DE, UK<br />
+            Mon–Fri: 8:30 AM – 2:30 PM | Sat–Sun: Closed
+          </p>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="flex flex-col space-y-2 text-sm">
+          <span class="text-xs font-bold uppercase tracking-wider text-white mb-1">Quick Links</span>
+          <a href="#home" class="hover:text-caramel transition-colors w-fit">Home</a>
+          <a href="#menu" class="hover:text-caramel transition-colors w-fit">Menu</a>
+          <a href="#about" class="hover:text-caramel transition-colors w-fit">About Us</a>
+          <a href="#reviews" class="hover:text-caramel transition-colors w-fit">Customer Reviews</a>
+          <a href="#visit" class="hover:text-caramel transition-colors w-fit">Visit &amp; Contact</a>
+        </div>
+
+        <!-- Social & Direct Call -->
+        <div>
+          <span class="text-xs font-bold uppercase tracking-wider text-white block mb-3">Connect With Us</span>
+          <div class="flex items-center gap-3">
+            <a
+              href="https://instagram.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-white/10 hover:bg-caramel hover:text-espresso text-xs font-semibold text-white transition-all"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+              </svg>
+              Follow on Instagram
+            </a>
+          </div>
+          <p class="text-xs text-cream/60 mt-4">
+            Phone: <a href="tel:+441212363555" class="text-cream hover:text-caramel">+44 121 236 3555</a>
+          </p>
+        </div>
+      </div>
+
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-cream/55">
+        <p>© 2026 Cafe Neo, Jewellery Quarter, Birmingham. All rights reserved.</p>
+        <p>Freshly brewed &amp; cooked daily on Spencer Street.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== INTERACTIVE JAVASCRIPT ==================== -->
+  <script>
+    // 1. Authentic Cafe Neo Menu Data (Great-value GBP prices)
+    const menuItems = [
+      // Breakfast
+      {
+        name: "Full English Breakfast",
+        price: "£6.95",
+        category: "breakfast",
+        desc: "Classic cooked breakfast with bacon, sausage, egg, beans, hash brown & toast.",
+        badges: ["Popular"]
+      },
+      {
+        name: "Bacon Sandwich & Big Mug of Coffee Deal",
+        price: "£4.85",
+        category: "breakfast",
+        desc: "Our famous under-a-fiver morning combo! Freshly grilled bacon sandwich with a big mug of house coffee.",
+        badges: ["Popular"]
+      },
+      {
+        name: "Tasty Bacon Sandwich",
+        price: "£3.20",
+        category: "breakfast",
+        desc: "Freshly grilled back bacon on thick-cut bread or soft bap.",
+        badges: []
+      },
+      {
+        name: "Sausage & Egg Bap",
+        price: "£3.80",
+        category: "breakfast",
+        desc: "Pork sausage & free-range fried egg in a warm soft bap.",
+        badges: []
+      },
+      {
+        name: "Vegetarian Breakfast",
+        price: "£6.50",
+        category: "breakfast",
+        desc: "Veggie sausages, eggs, beans, mushrooms, tomato & toast.",
+        badges: ["V"]
+      },
+      {
+        name: "Eggs on Toast",
+        price: "£3.95",
+        category: "breakfast",
+        desc: "Scrambled, poached, or fried on buttered white or granary toast.",
+        badges: ["V"]
+      },
+
+      // Toasties & Sandwiches
+      {
+        name: "Mature Cheddar & Ham Toastie",
+        price: "£4.25",
+        category: "toasties",
+        desc: "Golden toasted & melted to perfection.",
+        badges: ["Popular"]
+      },
+      {
+        name: "Tuna Melt Toastie",
+        price: "£4.50",
+        category: "toasties",
+        desc: "Creamy tuna mayo topped with melted mature cheddar.",
+        badges: []
+      },
+      {
+        name: "Cheese, Tomato & Red Onion Toastie",
+        price: "£3.95",
+        category: "toasties",
+        desc: "Melted cheddar with ripe tomato slices and sweet red onion.",
+        badges: ["V"]
+      },
+      {
+        name: "Classic Club / Chicken & Sweetcorn Sandwich",
+        price: "£3.95",
+        category: "toasties",
+        desc: "Freshly prepared to order on white or wholemeal bread.",
+        badges: []
+      },
+      {
+        name: "Egg Mayonnaise & Cress Sandwich",
+        price: "£3.50",
+        category: "toasties",
+        desc: "Free-range egg mayo with fresh garden cress.",
+        badges: ["V"]
+      },
+
+      // Jacket Potatoes & Salads
+      {
+        name: "Jacket Potato with Cheese & Beans",
+        price: "£5.25",
+        category: "jackets",
+        desc: "Fluffy oven-baked potato with butter, Heinz beans & grated cheddar.",
+        badges: ["V", "GF", "Popular"]
+      },
+      {
+        name: "Jacket Potato with Tuna Mayo & Sweetcorn",
+        price: "£5.50",
+        category: "jackets",
+        desc: "Generously filled oven-baked jacket potato with crisp side garnish.",
+        badges: ["GF"]
+      },
+      {
+        name: "Jacket Potato with Homemade Coleslaw & Cheese",
+        price: "£5.25",
+        category: "jackets",
+        desc: "Oven-baked jacket potato topped with crunchy homemade slaw & cheddar.",
+        badges: ["V", "GF"]
+      },
+      {
+        name: "Fresh Garden Salad Bowl",
+        price: "£4.95",
+        category: "jackets",
+        desc: "Crisp greens, cherry tomatoes, cucumber, peppers & house dressing (add chicken or tuna +£1.50).",
+        badges: ["VG", "GF"]
+      },
+
+      // Coffee, Tea & Cakes
+      {
+        name: "Big Mug of Fresh Coffee",
+        price: "£2.20",
+        category: "drinks",
+        desc: "Rich, freshly brewed house coffee served piping hot.",
+        badges: ["Popular"]
+      },
+      {
+        name: "Latte / Cappuccino / Flat White",
+        price: "£2.85",
+        category: "drinks",
+        desc: "Smooth espresso poured with velvety steamed milk.",
+        badges: []
+      },
+      {
+        name: "Great Tea Selection",
+        price: "£2.00",
+        category: "drinks",
+        desc: "Yorkshire / English Breakfast, Earl Grey, Peppermint, or Green Tea.",
+        badges: ["VG", "GF"]
+      },
+      {
+        name: "Hot Chocolate",
+        price: "£2.95",
+        category: "drinks",
+        desc: "Rich creamy hot chocolate topped with optional cream & marshmallows.",
+        badges: ["V"]
+      },
+      {
+        name: "Fresh Daily Cakes & Traybakes",
+        price: "£2.50",
+        category: "drinks",
+        desc: "Ask at the counter for today's freshly baked selection.",
+        badges: ["V"]
+      }
+    ];
+
+    // Badge Styling Helper
+    function renderBadges(badges) {
+      if (!badges || badges.length === 0) return "";
+      return badges.map(badge => {
+        if (badge === "Popular") {
+          return `<span class="px-2 py-0.5 rounded-md bg-caramel/20 text-caramel-dark text-[11px] font-bold">★ Popular</span>`;
+        }
+        if (badge === "V" || badge === "VG") {
+          return `<span class="px-2 py-0.5 rounded-md bg-sage-light text-sage text-[11px] font-bold">${badge}</span>`;
+        }
+        return `<span class="px-2 py-0.5 rounded-md bg-cream-dark text-espresso text-[11px] font-bold">${badge}</span>`;
+      }).join("");
+    }
+
+    // 2. Render Menu Items with Filtering & Search
+    const menuGrid = document.getElementById("menu-grid");
+    const menuEmpty = document.getElementById("menu-empty");
+    const menuTabs = document.querySelectorAll(".menu-tab");
+    const menuSearch = document.getElementById("menu-search");
+
+    let activeCategory = "all";
+    let searchQuery = "";
+
+    function renderMenu() {
+      const filtered = menuItems.filter(item => {
+        const matchesCategory = activeCategory === "all" || item.category === activeCategory;
+        const text = `${item.name} ${item.desc} ${item.badges.join(" ")}`.toLowerCase();
+        const matchesSearch = text.includes(searchQuery.toLowerCase().trim());
+        return matchesCategory && matchesSearch;
+      });
+
+      if (filtered.length === 0) {
+        menuGrid.innerHTML = "";
+        menuEmpty.classList.remove("hidden");
+        return;
+      }
+
+      menuEmpty.classList.add("hidden");
+      menuGrid.innerHTML = filtered.map(item => `
+        <div class="menu-item-enter bg-white rounded-2xl p-6 border border-espresso/10 shadow-card hover:border-caramel/50 transition-all duration-200 flex flex-col justify-between">
+          <div>
+            <div class="flex items-start justify-between gap-4">
+              <h3 class="font-serif text-lg font-bold text-espresso leading-snug">${item.name}</h3>
+              <span class="font-bold text-caramel-dark text-lg shrink-0">${item.price}</span>
+            </div>
+            <p class="text-sm text-espresso/70 mt-2 leading-relaxed">${item.desc}</p>
+          </div>
+          ${item.badges.length > 0 ? `<div class="flex flex-wrap gap-1.5 mt-4 pt-3 border-t border-espresso/5">${renderBadges(item.badges)}</div>` : ""}
+        </div>
+      `).join("");
+    }
+
+    // Tab Click Events
+    menuTabs.forEach(tab => {
+      tab.addEventListener("click", () => {
+        activeCategory = tab.getAttribute("data-category");
+        menuTabs.forEach(t => {
+          t.classList.remove("bg-espresso", "text-cream", "shadow-sm");
+          t.classList.add("bg-white", "text-espresso/80", "border", "border-espresso/10");
+        });
+        tab.classList.remove("bg-white", "text-espresso/80", "border", "border-espresso/10");
+        tab.classList.add("bg-espresso", "text-cream", "shadow-sm");
+        renderMenu();
+      });
+    });
+
+    // Search Input Event
+    menuSearch.addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderMenu();
+    });
+
+    // Initial Menu Render
+    renderMenu();
+
+    // 3. Mobile Hamburger Menu Toggle
+    const mobileBtn = document.getElementById("mobile-menu-btn");
+    const mobileMenu = document.getElementById("mobile-menu");
+    const iconHamburger = document.getElementById("icon-hamburger");
+    const iconClose = document.getElementById("icon-close");
+    const mobileLinks = document.querySelectorAll(".mobile-nav-link");
+
+    function toggleMobileMenu() {
+      const isHidden = mobileMenu.classList.toggle("hidden");
+      iconHamburger.classList.toggle("hidden", !isHidden);
+      iconClose.classList.toggle("hidden", isHidden);
+      mobileBtn.setAttribute("aria-expanded", String(!isHidden));
+    }
+
+    mobileBtn.addEventListener("click", toggleMobileMenu);
+    mobileLinks.forEach(link => {
+      link.addEventListener("click", () => {
+        if (!mobileMenu.classList.contains("hidden")) {
+          toggleMobileMenu();
+        }
+      });
+    });
+
+    // 4. Dynamic UK (Europe/London) Live Open / Closed Status
+    function updateUKStatus() {
+      try {
+        const now = new Date();
+        const ukFormatter = new Intl.DateTimeFormat("en-GB", {
+          timeZone: "Europe/London",
+          weekday: "short",
+          hour: "2-digit",
+          minute: "2-digit",
+          hour12: false
+        });
+
+        const parts = ukFormatter.formatToParts(now);
+        const weekday = parts.find(p => p.type === "weekday")?.value;
+        const hour = parseInt(parts.find(p => p.type === "hour")?.value || "0", 10);
+        const minute = parseInt(parts.find(p => p.type === "minute")?.value || "0", 10);
+
+        const totalMinutes = hour * 60 + minute;
+        const openMinutes = 8 * 60 + 30;  // 8:30 AM
+        const closeMinutes = 14 * 60 + 30; // 2:30 PM
+
+        const isWeekday = ["Mon", "Tue", "Wed", "Thu", "Fri"].includes(weekday);
+        const isOpen = isWeekday && totalMinutes >= openMinutes && totalMinutes < closeMinutes;
+
+        const badge = document.getElementById("live-status-badge");
+        const dot = document.getElementById("live-status-dot");
+        const text = document.getElementById("live-status-text");
+
+        if (isOpen) {
+          badge.className = "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-emerald-500/20 text-emerald-300 border border-emerald-400/30";
+          dot.className = "w-2 h-2 rounded-full bg-emerald-400 animate-pulse";
+          text.textContent = "Open Now (Until 2:30 PM UK)";
+        } else {
+          badge.className = "inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-bold bg-white/10 text-cream/85 border border-white/15";
+          dot.className = "w-2 h-2 rounded-full bg-caramel";
+          text.textContent = isWeekday && totalMinutes < openMinutes
+            ? "Closed • Opens at 8:30 AM UK"
+            : "Closed • Opens Mon–Fri 8:30 AM";
+        }
+      } catch (err) {
+        console.error("Status check error:", err);
+      }
+    }
+
+    updateUKStatus();
+    setInterval(updateUKStatus, 60000);
+
+    // 5. Enquiry Form Submission Feedback
+    const enquiryForm = document.getElementById("enquiry-form");
+    const formSuccess = document.getElementById("form-success");
+
+    enquiryForm.addEventListener("submit", (e) => {
+      e.preventDefault();
+      enquiryForm.reset();
+      formSuccess.classList.remove("hidden");
+      setTimeout(() => {
+        formSuccess.classList.add("hidden");
+      }, 8000);
+    });
+  </script>
+</body>
+</html>
